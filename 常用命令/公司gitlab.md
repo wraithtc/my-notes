@@ -10,7 +10,7 @@ mD$84Shv
 4. 输入：宠语视频、音频
 5. 输出：情绪标签、互动建议
 6.   3. 再进 diskpart 重新来：
-
+8F9E0D34DD9D331EE000
   select vdisk file="D:\wsl\ubuntu\ext4.vhdx"
   attach vdisk readonly
   compact vdisk
